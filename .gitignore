@@ -1,0 +1,13 @@
+# Raw, Uncensored Captures
+raw_screenshots/
+
+# Sensitive VPN files, keys and network captures
+
+*.ovpn
+*.pcap
+*.pcapng
+*.key
+*.pem
+id_rsa*
+loot/
+.env
