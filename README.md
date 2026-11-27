@@ -10,7 +10,7 @@ Technical documentation, incident analysis, and walkthroughs for hands-on cybers
 
 | Room / Lab | Platform | Difficulty | Tools / Focus | Write-up |
 | :--- | :--- | :--- | :--- | :--- |
-| *Upcoming Room* | TryHackMe | Easy | Wireshark, Wazuh SIEM, Log Analysis | [View Write-up](./tryhackme/example-blue.md) |
+| *Upcoming Room* | TryHackMe | Easy | Wireshark, Wazuh SIEM, Log Analysis | *In progress* |
 
 ---
 
@@ -18,7 +18,7 @@ Technical documentation, incident analysis, and walkthroughs for hands-on cybers
 
 | Room / Lab | Platform | Difficulty | Tools / Focus | Write-up |
 | :--- | :--- | :--- | :--- | :--- |
-| *Upcoming Room* | TryHackMe | Easy | Nmap, Gobuster, Linux PrivEsc | [View Write-up](./tryhackme/example-red.md) |
+| Brains (Red Team Phase) | TryHackMe | Easy | Nmap, Python PoC, Metasploit (CVE-2024-27198) | [View Write-up](./tryhackme/brains.md) |
 
 ---
 
@@ -26,7 +26,7 @@ Technical documentation, incident analysis, and walkthroughs for hands-on cybers
 
 | Challenge / Machine | Platform | Category | Difficulty | Write-up |
 | :--- | :--- | :--- | :--- | :--- |
-| *Upcoming Challenge* | TryHackMe | Web / Crypto / Boot2Root | Easy | [View Write-up](./tryhackme/example-ctf.md) |
+| Brains | TryHackMe | Boot2Root / CVE Exploitation | Easy | [View Write-up](./tryhackme/brains.md) |
 
 ---
 
