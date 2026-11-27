@@ -10,7 +10,7 @@ Technical documentation, incident analysis, and walkthroughs for hands-on cybers
 
 | Room / Lab | Platform | Difficulty | Tools / Focus | Write-up |
 | :--- | :--- | :--- | :--- | :--- |
-| *Upcoming Room* | TryHackMe | Easy | Wireshark, Wazuh SIEM, Log Analysis | *In progress* |
+| Brains (DFIR & Splunk) | TryHackMe | Easy | Splunk, Log Analysis, Incident Response | [View Write-up](./tryhackme/brains.md#4-incident-investigation--forensics-blue-team--splunk) |
 
 ---
 
@@ -18,7 +18,7 @@ Technical documentation, incident analysis, and walkthroughs for hands-on cybers
 
 | Room / Lab | Platform | Difficulty | Tools / Focus | Write-up |
 | :--- | :--- | :--- | :--- | :--- |
-| Brains (Red Team Phase) | TryHackMe | Easy | Nmap, Python PoC, Metasploit (CVE-2024-27198) | [View Write-up](./tryhackme/brains.md) |
+| Brains (Exploitation) | TryHackMe | Easy | Nmap, Python PoC, Metasploit (CVE-2024-27198) | [View Write-up](./tryhackme/brains.md#1-reconnaissance--enumeration) |
 
 ---
 
@@ -26,7 +26,7 @@ Technical documentation, incident analysis, and walkthroughs for hands-on cybers
 
 | Challenge / Machine | Platform | Category | Difficulty | Write-up |
 | :--- | :--- | :--- | :--- | :--- |
-| Brains | TryHackMe | Boot2Root / CVE Exploitation | Easy | [View Write-up](./tryhackme/brains.md) |
+| Brains | TryHackMe | Boot2Root / DFIR | Easy | [View Write-up](./tryhackme/brains.md) |
 
 ---
 
