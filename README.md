@@ -34,3 +34,14 @@ Technical documentation, incident analysis, and walkthroughs for hands-on cybers
 
 - `tryhackme/`: Step-by-step technical methodology and notes for TryHackMe rooms and CTFs.
 - `assets/`: Sanitized screenshots and supporting diagrams.
+
+---
+
+## Author
+
+- **Martín Saavedra** — Cyberdefense Student (UNDEF) & IT Support Specialist
+- **LinkedIn:** [linkedin.com/in/martin-saavedra-g1](https://www.linkedin.com/in/martin-saavedra-g1)
+
+## License & Usage
+
+© 2026 Martín Saavedra. All rights reserved. Shared strictly for educational and portfolio review purposes; unauthorized reproduction or redistribution is prohibited.
