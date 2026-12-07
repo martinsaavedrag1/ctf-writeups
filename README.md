@@ -11,7 +11,7 @@ Technical documentation, incident analysis, and walkthroughs for hands-on cybers
 | Room / Lab | Platform | Difficulty | Tools / Focus | Write-up |
 | :--- | :--- | :--- | :--- | :--- |
 | Brains (DFIR & Splunk) | TryHackMe | Easy | Splunk, Log Analysis, Incident Response | [View Write-up](./tryhackme/brains.md#4-incident-investigation--forensics-blue-team--splunk) |
-
+| Snort Challenge: Live Attacks | TryHackMe | Medium | Snort IPS (`afpacket`), `tcpdump`, `u2spewfoo`, Traffic Analysis | [View Write-up](./tryhackme/snort-challenge-live-attacks/README.md) |
 ---
 
 ## Red Team & Pentesting
