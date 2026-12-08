@@ -19,7 +19,7 @@ Technical documentation, incident analysis, and walkthroughs for hands-on cybers
 | Room / Lab | Platform | Difficulty | Tools / Focus | Write-up |
 | :--- | :--- | :--- | :--- | :--- |
 | Brains (Exploitation) | TryHackMe | Easy | Nmap, Python PoC, Metasploit (CVE-2024-27198) | [View Write-up](./tryhackme/brains.md#1-reconnaissance--enumeration) |
-
+| Surfer | TryHackMe | Easy | SSRF, Web Enumeration, curl, Traffic/Request Analysis | [View Write-up](./tryhackme/surfer/README.md) |
 ---
 
 ## CTF Challenges
